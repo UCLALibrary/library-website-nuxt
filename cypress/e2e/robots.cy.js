@@ -1,5 +1,5 @@
 describe('robots.txt', () => {
-  it('is available at the root route', () => {
+  it('is available at the root route ', () => {
     cy.request('/robots.txt')
       .then(({ status, body }) => {
         expect(status).to.eq(200)
